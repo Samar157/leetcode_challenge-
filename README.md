@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Samar157/leetcode_challenge-/tree/master/0258-add-digits) |
+| [0415-add-strings](https://github.com/Samar157/leetcode_challenge-/tree/master/0415-add-strings) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Samar157/leetcode_challenge-/tree/master/1352-product-of-the-last-k-numbers) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Samar157/leetcode_challenge-/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Samar157/leetcode_challenge-/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Samar157/leetcode_challenge-/tree/master/0258-add-digits) |
+| [0415-add-strings](https://github.com/Samar157/leetcode_challenge-/tree/master/0415-add-strings) |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/Samar157/leetcode_challenge-/tree/master/1945-sum-of-digits-of-string-after-convert) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Samar157/leetcode_challenge-/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Samar157/leetcode_challenge-/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -74,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0345-reverse-vowels-of-a-string](https://github.com/Samar157/leetcode_challenge-/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/Samar157/leetcode_challenge-/tree/master/0383-ransom-note) |
+| [0415-add-strings](https://github.com/Samar157/leetcode_challenge-/tree/master/0415-add-strings) |
 | [0771-jewels-and-stones](https://github.com/Samar157/leetcode_challenge-/tree/master/0771-jewels-and-stones) |
 | [0830-positions-of-large-groups](https://github.com/Samar157/leetcode_challenge-/tree/master/0830-positions-of-large-groups) |
 | [1370-increasing-decreasing-string](https://github.com/Samar157/leetcode_challenge-/tree/master/1370-increasing-decreasing-string) |
